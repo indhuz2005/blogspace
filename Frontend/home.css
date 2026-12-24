@@ -1,0 +1,113 @@
+.logo{
+    color:rgba(80, 60, 149,0.75);
+    font-weight: bold;
+    font-size:larger;
+}
+ul {
+    list-style: none;
+}
+
+.navbar ul{
+   margin-top: 6px;
+    height: 40px;
+    background-color: rgba(184, 219, 203, 0.75);
+display: flex;
+ flex-direction:row;
+align-items:center;
+  box-sizing: border-box;
+ justify-content: space-between;
+  padding-right: 30px;
+}
+
+.nav1{
+    display: flex;
+    justify-content: flex-end;
+    flex-direction:row;
+    align-items:center;
+    gap:25px;
+    justify-content: space-between;
+}
+
+body{
+    min-height:500vh;
+}
+
+img{
+    
+    width: 100%;
+    height: 500px;
+    display: block;
+    object-fit: cover;
+    margin-top: 6px;
+
+}
+
+.option ul {
+    display:flex;
+    flex-direction:row;
+align-items:center;
+justify-content: center;
+gap:50px;
+padding-right: 20px;
+padding-left: 20px;
+  list-style: none;
+  
+}
+.option li{
+    background-color: rgba(184, 219, 203, 0.75) ;
+    padding:5px 8px;
+    border-radius: 20px;
+    color:rgba(80, 60, 149);
+}
+
+.posts p{
+    margin:10px;
+    font-size: large;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+
+.cardgrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.cardgrid > div {
+    background-color: rgb(255, 248, 240);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.cardgrid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.cardgrid h2 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 15px 20px 10px;
+}
+
+.cardgrid p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 10px 20px 15px;
+    line-height: 1.5;
+}
+
+.cardgrid button {
+    margin: 0 20px 20px;
+    padding: 10px 18px;
+    background-color: rgb(83, 99, 55);
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
