@@ -1,11 +1,14 @@
 body{
     text-align:center;
     background-color:rgba(184, 219, 203, 0.75);
-  padding:200px 400px 50px 400px;
-  
+    font-family: 'Times New Roman', Times, serif;
    backdrop-filter: blur(10px);
-   min-height:50vh;
+   min-height:100vh;
    position: relative;
+   margin:0;
+   display:flex;
+   justify-content: center;
+   align-items: center;
   
 }
 
@@ -57,5 +60,6 @@ img{
 .text{
     text-decoration: underline;
 }
+
 
 
