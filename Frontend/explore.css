@@ -42,11 +42,8 @@ body{
 img{
     
     width: 100%;
-    height: 500px;
-    display: block;
+    height: 250px;
     object-fit: cover;
-    margin-top: 6px;
-
 }
 
 
@@ -221,7 +218,60 @@ hr {
   margin:0px;
     border: none;
     height: 3px;
-   
+   margin-left: 200px;
     background-color: #55663e;
      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+     position:relative;
+}
+
+.search-box {
+   position: absolute;
+      top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 45%;
+}
+
+
+ .search-box input{
+    width: 100%;
+    padding: 12px 20px;
+    border-radius: 25px;
+    border: 1px solid #a5b995;
+    box-sizing: border-box;
+    position: static;
+    margin: 0;
+   background-color: transparent;
+   background-color: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(5px);
+    border: 1px solid rgba(85, 102, 62, 0.5);
+ }
+
+.explore{
+    position:relative;
+}
+
+.latest {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.latest p {
+    font-size: large;
+    margin: 10px;
+    white-space: nowrap;
+    font-style: italic;
+    font-size: large;
+    font-weight: 100px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgba(80, 60, 149,0.75);
+}
+
+.latest hr {
+    flex: 1;
+    height: 3px;
+    border: none;
+    background-color: #55663e;
+    margin: 0;
 }
