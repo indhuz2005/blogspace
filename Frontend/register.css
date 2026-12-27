@@ -17,6 +17,7 @@ body{
     width: 850px;
     height: 500px;
     background: white;
+    
     border-radius: 20px;
     overflow: hidden;
 color:#3F5035;
@@ -54,9 +55,16 @@ color:#3F5035;
 
 button{
     background-color:#596747 ;
+    
     color:white;
+    border-radius: 10px;
 }
 button:hover{
    background-color:#3F5035;
+}
+
+input{
+    border-radius: 10px;
+     border-color: rgb(80, 60, 149);
 }
 
