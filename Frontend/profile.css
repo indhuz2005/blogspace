@@ -51,7 +51,7 @@ img{
     display: flex;
     justify-content: space-between;
     align-items: center;
-
+ border: 1px solid #e4dcc7;
     background-color: rgb(255, 248, 240);
     padding: 15px 30px;
     margin: 20px;
@@ -147,8 +147,15 @@ button{
     border-radius: 18px;
     overflow: hidden;
      height: 280px;
+       transition: transform 0.3s ease, box-shadow 0.3s ease;
+
     box-shadow: 0 4px 10px rgba(0,0,0,0.15);
     min-width: 0;
+}
+
+.cardgrid > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
 }
 
 .cardgrid img {
@@ -164,10 +171,11 @@ button{
 }
 
 .cardgrid p {
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    margin: 10px 20px 15px;
+      font-family: Georgia, serif;
+    color: #3f472d;
+    font-size: 15px;
     line-height: 1.5;
+    padding: 0 5px;
 }
 
 .cardgrid button {
@@ -283,3 +291,33 @@ button{
     width: 100vw;
     margin-left: 0;
  }
+
+
+
+
+ span {
+    display: block;
+}
+ .cardgrid > div p b {
+    display: block;
+    min-height: 40px;
+}
+.cardgrid > div p {
+    min-height: 45px;
+    margin: 10px;
+   
+}
+
+.quick li a {
+    text-decoration: none;
+    color: #4f6035;
+    
+    padding: 10px;
+    transition: 0.3s;
+}
+
+.quick li a:hover {
+    background-color: #e4ebd8;
+    border-radius: 10px;
+    transform: translateX(5px);
+}
