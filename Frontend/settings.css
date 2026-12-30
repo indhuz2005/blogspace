@@ -38,6 +38,7 @@ align-items:center;
 body{
     min-height:100vh;
         overflow-x: hidden;
+         margin:0;
 }
 
 img{
@@ -286,6 +287,21 @@ hr {
     cursor: pointer;
 }
 
+.photo i {
+    position: absolute;
+   
+   top:50px;
+   right: 20px;
+    background-color: #0f0f0e;
+    color: white;
+    padding: 7px;
+    border-radius: 50%;
+    font-size: 13px;
+}
+
+.photo{
+    position: relative;
+}
 
 
  
